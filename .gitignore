@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+output_image/
+.spec-workflow/
+
+*.doc
+*.docx
+*.pdf
